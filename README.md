@@ -9,7 +9,7 @@ It is designed to demonstrate **basic Kotlin programming concepts** and **menu-d
 - Add new tasks
 - View all tasks
 - Mark tasks as completed
-- Delete tasks
+- Delete task
 - Simple command-line interface
 
 ## Tech Stack
